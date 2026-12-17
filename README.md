@@ -1,10 +1,6 @@
 # Pedro Pessanha | Data & Analytics
 
-Analista de Dados com experiência em ambientes corporativos de grande 
-porte, desenvolvendo soluções que transformam dados em decisões 
-estratégicas. Formação em Ciência de Dados pela FIAP (2026), com 
-projetos práticos em machine learning, visualização de dados, 
-modelagem dimensional e automação de processos.
+Atuo como Analista de Suporte Sênior na Minsait e sou formado em Ciência de Dados pela FIAP (2026). No trabalho, uso SQL para investigar inconsistências em sistemas corporativos e acompanho indicadores operacionais. Neste portfólio, reúno projetos de análise e visualização de dados, modelagem dimensional, automação e machine learning, com Python, SQL e Power BI.
 
 ---
 
